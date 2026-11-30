@@ -1,5 +1,7 @@
 # Welcome to your Lovable project
 
+![Demo](docs/demo.gif)
+
 ## Project info
 
 **URL**: https://lovable.dev/projects/acfa40f7-c0b8-42c8-98e6-ef3fe47f4081
