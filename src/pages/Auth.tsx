@@ -38,8 +38,8 @@ const Auth = () => {
         if (error) throw error;
         toast({ title: "Account created! Please check your email." });
       }
-    } catch (error: any) {
-      toast({ title: "Error", description: error.message, variant: "destructive" });
+    } catch (error) {
+      toast({ title: "Error", description: error instanceof Error ? error.message : String(error), variant: "destructive" });
     } finally {
       setLoading(false);
     }
